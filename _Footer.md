@@ -1,0 +1,1 @@
+Espelho de [`docs/`](https://github.com/gabrielvinicius/da-midia-ao-conhecimento/tree/main/docs), atualizado a cada mudança na `main`. Para corrigir uma página, edite o arquivo em `docs/` num PR: mudanças feitas aqui são sobrescritas. Também em [docs.gabrielvinicius.dev](https://docs.gabrielvinicius.dev).
