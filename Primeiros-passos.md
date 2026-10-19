@@ -85,7 +85,8 @@ que você colocou no `.env`. Você verá o **Painel**, ainda sem mídias.
 
 1. Clique em **Enviar mídia**.
 2. Arraste o arquivo para a área de envio ou clique para escolhê-lo.
-3. Mantenha **Local (Filesystem)** como armazenamento e clique em **Enviar**.
+3. Clique em **Enviar**. As **Opções avançadas** já vêm com o padrão do
+   sistema.
 
 O arquivo aparece no Painel com o estado **Processando**. Repare no sino, no
 alto da página: os avisos chegam em tempo real, sem recarregar.
@@ -138,6 +139,8 @@ sistema. Para apagar tudo, inclusive o banco e as mídias, acrescente `-v`.
 
 ## Próximos passos
 
+- Conheça cada tela da plataforma: [Manual do usuário](Manual-do-usu%C3%A1rio)
+  e [Manual do administrador](Manual-do-administrador).
 - Entenda o que aconteceu em cada etapa: [Pipeline de processamento](Pipeline-de-processamento).
 - Rode com GPU ou troque os modelos: [Modelos e etapas da análise](Modelos-e-etapas-da-an%C3%A1lise).
 - Coloque em produção: [Implantar em produção](Implantar-em-produ%C3%A7%C3%A3o).

@@ -6,6 +6,8 @@
 
 **Guias**
 
+- [Manual do usuário](Manual-do-usu%C3%A1rio)
+- [Manual do administrador](Manual-do-administrador)
 - [Implantar em produção](Implantar-em-produ%C3%A7%C3%A3o)
 - [Publicar na internet](Publicar-na-internet)
 - [Cópias de segurança](C%C3%B3pias-de-seguran%C3%A7a)
